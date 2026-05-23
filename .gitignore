@@ -1,0 +1,10 @@
+venv/
+output/
+models/
+.env
+__pycache__/
+*.pyc
+*.pt
+*.onnx
+poppler/
+dataset/
